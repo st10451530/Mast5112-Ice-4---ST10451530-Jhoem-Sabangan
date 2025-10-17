@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Destinations</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>World Travel Destinations</h1>
+            <p class="subtitle">Discover amazing places around the globe</p>
+        </header>
+        
+        <div class="destinations-grid">
+            <div class="destination">
+                <div class="thumbnail-container">
+                    <img src="https://images.pexels.com/photos/672532/pexels-photo-672532.jpeg" alt="Santorini" class="thumbnail" onclick="toggleDescription('santorini-description'); openLightbox('https://images.pexels.com/photos/672532/pexels-photo-672532.jpeg', 'Santorini, Greece')">
+                </div>
+                <div class="destination-content">
+                    <h2>Santorini, Greece</h2>
+                    <p>Click the image to view details</p>
+                    <div id="santorini-description" class="description">
+                        <p>Santorini is a stunning Greek island in the Aegean Sea, famous for its whitewashed buildings with blue domes, breathtaking sunsets, and crystal-clear waters. It's a popular destination for honeymooners and travelers seeking romance and beauty.</p>
+                        <button class="btn" onclick="openLightbox('https://images.pexels.com/photos/672532/pexels-photo-672532.jpeg', 'Santorini, Greece')">View Full Image</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="destination">
+                <div class="thumbnail-container">
+                    <img src="https://images.pexels.com/photos/208745/pexels-photo-208745.jpeg" alt="Kyoto" class="thumbnail" onclick="toggleDescription('kyoto-description'); openLightbox('https://images.pexels.com/photos/208745/pexels-photo-208745.jpeg', 'Kyoto, Japan')">
+                </div>
+                <div class="destination-content">
+                    <h2>Kyoto, Japan</h2>
+                    <p>Click the image to view details</p>
+                    <div id="kyoto-description" class="description">
+                        <p>Kyoto is Japan's former capital, known for its numerous classical Buddhist temples, gardens, imperial palaces, Shinto shrines, and traditional wooden houses. It's also famous for its formal traditions such as kaiseki dining and geisha culture.</p>
+                        <button class="btn" onclick="openLightbox('https://images.pexels.com/photos/208745/pexels-photo-208745.jpeg', 'Kyoto, Japan')">View Full Image</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="destination">
+                <div class="thumbnail-container">
+                    <img src="https://images.pexels.com/photos/290386/pexels-photo-290386.jpeg" alt="Machu Picchu" class="thumbnail" onclick="toggleDescription('machu-description'); openLightbox('https://images.pexels.com/photos/290386/pexels-photo-290386.jpeg', 'Machu Picchu, Peru')">
+                </div>
+                <div class="destination-content">
+                    <h2>Machu Picchu, Peru</h2>
+                    <p>Click the image to view details</p>
+                    <div id="machu-description" class="description">
+                        <p>Machu Picchu is a 15th-century Inca citadel located in the Eastern Cordillera of southern Peru on a mountain ridge. Often referred to as the "Lost City of the Incas", it is the most familiar icon of Inca civilization and a UNESCO World Heritage Site.</p>
+                        <button class="btn" onclick="openLightbox('https://images.pexels.com/photos/290386/pexels-photo-290386.jpeg', 'Machu Picchu, Peru')">View Full Image</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="destination">
+                <div class="thumbnail-container">
+                    <img src="https://images.pexels.com/photos/189296/pexels-photo-189296.jpeg" alt="Bali" class="thumbnail" onclick="toggleDescription('bali-description'); openLightbox('https://images.pexels.com/photos/189296/pexels-photo-189296.jpeg', 'Bali, Indonesia')">
+                </div>
+                <div class="destination-content">
+                    <h2>Bali, Indonesia</h2>
+                    <p>Click the image to view details</p>
+                    <div id="bali-description" class="description">
+                        <p>Bali is an Indonesian island known for its forested volcanic mountains, iconic rice paddies, beaches, and coral reefs. The island is home to religious sites such as cliffside Uluwatu Temple and is famous for its yoga and meditation retreats.</p>
+                        <button class="btn" onclick="openLightbox('https://images.pexels.com/photos/189296/pexels-photo-189296.jpeg', 'Bali, Indonesia')">View Full Image</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="destination">
+                <div class="thumbnail-container">
+                    <img src="https://images.pexels.com/photos/1054218/pexels-photo-1054218.jpeg" alt="Swiss Alps" class="thumbnail" onclick="toggleDescription('alps-description'); openLightbox('https://images.pexels.com/photos/1054218/pexels-photo-1054218.jpeg', 'Swiss Alps, Switzerland')">
+                </div>
+                <div class="destination-content">
+                    <h2>Swiss Alps, Switzerland</h2>
+                    <p>Click the image to view details</p>
+                    <div id="alps-description" class="description">
+                        <p>The Swiss Alps offer some of the most dramatic and beautiful mountain scenery in Europe. With picturesque villages, crystal-clear lakes, and world-class skiing, this region is a paradise for outdoor enthusiasts and those seeking breathtaking natural beauty.</p>
+                        <button class="btn" onclick="openLightbox('https://images.pexels.com/photos/1054218/pexels-photo-1054218.jpeg', 'Swiss Alps, Switzerland')">View Full Image</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="destination">
+                <div class="thumbnail-container">
+                    <img src="https://images.pexels.com/photos/2190283/pexels-photo-2190283.jpeg" alt="New York" class="thumbnail" onclick="toggleDescription('nyc-description'); openLightbox('https://images.pexels.com/photos/2190283/pexels-photo-2190283.jpeg', 'New York City, USA')">
+                </div>
+                <div class="destination-content">
+                    <h2>New York City, USA</h2>
+                    <p>Click the image to view details</p>
+                    <div id="nyc-description" class="description">
+                        <p>New York City comprises 5 boroughs sitting where the Hudson River meets the Atlantic Ocean. Its iconic sites include skyscrapers such as the Empire State Building, sprawling Central Park, and neon-lit Times Square, and the Statue of Liberty.</p>
+                        <button class="btn" onclick="openLightbox('https://images.pexels.com/photos/2190283/pexels-photo-2190283.jpeg', 'New York City, USA')">View Full Image</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="lightbox" id="lightbox">
+            <span class="lightbox-close" onclick="closeLightbox()">×</span>
+            <div class="lightbox-content">
+                <img id="lightbox-img" src="" alt="">
+                <p id="lightbox-caption" class="lightbox-caption"></p>
+            </div>
+        </div>
+        
+        <footer>
+            <p>&copy; 2023 World Travel Destinations. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
